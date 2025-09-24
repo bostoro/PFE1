@@ -1,4 +1,5 @@
 // ===========================================================
+{  
   "name": "Exercises-Playground",
   // Build from our Dockerfile (Python + Tk)
   "build": {
